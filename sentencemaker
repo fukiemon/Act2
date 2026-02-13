@@ -1,0 +1,22 @@
+// First story variables
+let adjective = "fluffy";
+let noun = "cat";
+let verb = "sleeps";
+let place = "cozy sofa";
+let adjective2 = "white";
+let noun2 = "mouse";
+
+let firstStory = "Once upon a time, there was a " + adjective + " " + noun + " who loved to eat " + noun2 + ". The " + noun + " lived in a " + place + " and had " + adjective2 + " nostrils that could breathe fire whenever it " + verb + ".";
+
+console.log("First story:", firstStory);
+
+adjective = "scary";
+noun = "wolf";
+verb = "growls";
+place = "mountains";
+adjective2 = "brown";
+noun2 = "bunny";
+
+let secondStory = "Once upon a time, there was a " + adjective + " " + noun + " who loved to eat " + noun2 + ". The " + noun + " lived in the " + place + " and had " + adjective2 + " nostrils that could breathe fire whenever it " + verb + ".";
+
+console.log("Second story:", secondStory);
